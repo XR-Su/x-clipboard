@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tile" x1=".1" y1="0" x2=".9" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#7799ff"/><stop offset=".54" stop-color="#526ee9"/><stop offset="1" stop-color="#344ac0"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset="1" stop-color="#e8efff"/></linearGradient>
+    <filter id="shadow" x="-.4" y="-.4" width="1.8" height="1.8"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect x="46" y="46" width="932" height="932" rx="222" fill="url(#tile)"/>
+  <rect x="46" y="46" width="932" height="932" rx="222" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="4"/>
+  <rect x="291" y="245" width="480" height="574" rx="75" fill="#1b2786" opacity=".27" filter="url(#shadow)"/>
+  <rect x="287" y="205" width="462" height="583" rx="74" fill="#cbd8ff" transform="rotate(8 518 497)"/>
+  <rect x="231" y="233" width="482" height="588" rx="74" fill="url(#paper)"/>
+  <rect x="361" y="192" width="224" height="94" rx="46" fill="#fafdff"/>
+  <rect x="299" y="376" width="340" height="38" rx="19" fill="#c1cef4"/>
+  <rect x="299" y="464" width="276" height="38" rx="19" fill="#c1cef4"/>
+  <rect x="299" y="552" width="207" height="38" rx="19" fill="#c1cef4"/>
+  <circle cx="688" cy="682" r="147" fill="#f7faff"/>
+  <circle cx="688" cy="682" r="117" fill="#5778e8"/>
+  <path d="M634 654h93m-24-25 25 25-25 25M742 710h-93m24-25-25 25 25 25" fill="none" stroke="#fff" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
